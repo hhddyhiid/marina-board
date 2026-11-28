@@ -1,0 +1,13 @@
+{
+  "name": "marina-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small board for the harbour machines: clock, uptime and the state of the link.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
