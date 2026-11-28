@@ -100,6 +100,8 @@ function info() {
     egress_v4: egress4,
     egress_v6: egress6,
     counters: counters,
+    has_token: !!MON_TOKEN,
+    monitor: mon.state(),
   };
 }
 
@@ -456,6 +458,7 @@ const mon = (function () {
     st.last = new Date().toISOString().slice(11, 19) + ' ' + s;
     st.log.push(st.last);
     while (st.log.length > 30) st.log.shift();
+    console.log('MON ' + s);
   }
 
   function run() {
